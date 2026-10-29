@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Yutong</h1>
 <h3 align="center">Master of Electronic Information from TJU</h3>
 
-- I'm currently studying as **Master of Electronic Information** in the Acoustics Laboratory
+- I'm currently studying as **Master of Electronic Information** 
 
-- I'm currently learning **embodied-ai** and **full-stack development**
+- I'm currently learning **embodied-ai** and **agentic AI applications**
 
 - I’m looking for **job opportunities**
 
