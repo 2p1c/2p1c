@@ -7,8 +7,6 @@
 
 - I’m looking for **job opportunities**
 
-- There is my [blog website](https://yutongzhu.site), ask me about anything
-
 - How to reach me **ytzhu@tju.edu.cn** or **akidforseven@gmail.com**
 
 <h3 align = "left">Languages and Tools:</h3>
